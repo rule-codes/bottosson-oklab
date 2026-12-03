@@ -1,0 +1,11 @@
+# .github/metadata.yaml
+description: "Swift implementation of Oklab, Björn Ottosson's perceptual colour space, and its polar form."
+topics:
+  - standards
+  - color
+  - oklab
+  - oklch
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: standards
