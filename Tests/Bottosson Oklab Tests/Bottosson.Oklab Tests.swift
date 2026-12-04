@@ -1,6 +1,5 @@
-import Testing
-
 import Bottosson_Oklab
+import Testing
 
 enum `Bottosson.Oklab Tests` {}
 
