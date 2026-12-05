@@ -1,4 +1,4 @@
-public import ISO_9899_Core
+public import ISO_9899
 
 extension Bottosson.Oklab {
 

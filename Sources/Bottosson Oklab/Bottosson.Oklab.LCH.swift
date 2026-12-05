@@ -1,4 +1,4 @@
-import ISO_9899_Core
+import ISO_9899
 
 extension Bottosson.Oklab {
     /// A place in Oklab in polar form, as Ottosson gives it: lightness `l`, chroma `c` and hue `h` in degrees.

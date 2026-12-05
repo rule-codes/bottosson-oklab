@@ -21,7 +21,7 @@ let package = Package(
         .target(
             name: "Bottosson Oklab",
             dependencies: [
-                .product(name: "ISO 9899 Core", package: "iso-9899")
+                .product(name: "ISO 9899", package: "iso-9899")
             ]
         ),
         .testTarget(
