@@ -1,13 +1,9 @@
 extension Bottosson {
-    /// A place in Oklab, Björn Ottosson's perceptual colour space ("A perceptual color space for image processing",
-    /// bottosson.github.io, 2020): lightness `l` from 0 to 1, and the opponent axes `a` (green to red) and `b`
-    /// (blue to yellow), unbounded. Oklab is relative to the D65 white.
     public struct Oklab: Sendable, Hashable {
         public var l: Double
         public var a: Double
         public var b: Double
 
-        /// A place with its lightness clamped to 0 through 1; a NaN lightness becomes 0.
         public init(l: Double, a: Double, b: Double) {
             self.l = l.clamped(to: 0...1)
             self.a = a

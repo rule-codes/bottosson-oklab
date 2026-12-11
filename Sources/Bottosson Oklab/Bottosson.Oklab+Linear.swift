@@ -2,11 +2,6 @@ public import ISO_9899
 
 extension Bottosson.Oklab {
 
-    /// The place in Oklab (Ottosson 2020) of a linear sRGB colour, in any binary floating-point precision:
-    /// linear light to cone responses by Ottosson's first matrix, a cube root of each, then to L, a and b by his
-    /// second matrix. Components are taken as they are, unclamped; the cube root of a negative response is
-    /// negative. The cube root is worked in `Double` and rounded to `Value`. `Color`'s conversion reaches
-    /// Oklab through this, so for `Double` the two agree bit for bit on the same linear components.
     @inlinable
     public static func coordinates<Value: BinaryFloatingPoint>(
         red: Value,
@@ -28,9 +23,6 @@ extension Bottosson.Oklab {
         )
     }
 
-    /// The linear sRGB colour at a place in Oklab, in any binary floating-point precision: the inverse of
-    /// `coordinates(red:green:blue:)` to the digits of Ottosson's inverse matrices, unclamped, so a place outside
-    /// sRGB gives components outside 0 to 1. `Color`'s conversion from Oklab goes through this.
     @inlinable
     public static func linear<Value: BinaryFloatingPoint>(
         l: Value,

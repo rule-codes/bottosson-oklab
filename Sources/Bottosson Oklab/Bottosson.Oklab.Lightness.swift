@@ -1,5 +1,4 @@
 extension Bottosson.Oklab {
-    /// An Oklab lightness, 0 through 1.
     public struct Lightness: Sendable, Hashable {
         public let value: Double
 
