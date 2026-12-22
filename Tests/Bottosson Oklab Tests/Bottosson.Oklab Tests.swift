@@ -65,6 +65,11 @@ extension `Bottosson.Oklab Tests`.Test.Unit {
     }
 
     @Test
+    func `a Lightness gives the same color as its value`() throws {
+        #expect(Oklab(l: try Oklab.Lightness(0.5), a: 0.1, b: -0.1) == Oklab(l: 0.5, a: 0.1, b: -0.1))
+    }
+
+    @Test
     func `Oklab to LCH`() {
         let lch = Oklab.LCH(Oklab(l: 0.5, a: 0.1, b: 0.1))
         #expect(abs(lch.l - 0.5) < 0.001)
