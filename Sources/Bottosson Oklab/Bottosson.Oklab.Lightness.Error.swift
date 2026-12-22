@@ -1,5 +1,5 @@
 extension Bottosson.Oklab.Lightness {
-    public struct Error: Swift::Error, Sendable, CustomStringConvertible {
+    public struct Error: Swift::Error, CustomStringConvertible {
         public let value: Double
     }
 }
@@ -18,3 +18,6 @@ extension Bottosson.Oklab.Lightness.Error {
         return text
     }
 }
+
+extension Bottosson.Oklab.Lightness.Error: Swift.Equatable {}
+extension Bottosson.Oklab.Lightness.Error: Swift.Hashable {}
