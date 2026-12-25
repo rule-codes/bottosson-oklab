@@ -15,14 +15,14 @@ let package = Package(
         .library(name: "Bottosson Oklab", targets: ["Bottosson Oklab"])
     ],
     dependencies: [
-        .package(url: "https://github.com/rule-codes/bottosson", branch: "main"),
+        .package(url: "https://github.com/rule-codes/bottosson-publications", branch: "main"),
         .package(url: "https://github.com/rule-codes/iso-9899", branch: "main"),
     ],
     targets: [
         .target(
             name: "Bottosson Oklab",
             dependencies: [
-                .product(name: "Bottosson", package: "bottosson"),
+                .product(name: "Bottosson", package: "bottosson-publications"),
                 .product(name: "ISO 9899", package: "iso-9899"),
             ]
         ),
