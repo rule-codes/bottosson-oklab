@@ -1,0 +1,16 @@
+[
+  {
+    "place": "Sources/Bottosson Oklab/Bottosson.Oklab.LCH.swift init unseen",
+    "digest": "65d5b846a7a64d4e",
+    "claim": "safe",
+    "reason": "truncatingRemainder(dividingBy:) of a Double is the IEEE 754 remainder, which takes every value and answers NaN for an infinite or NaN hue. It gets the hue as the caller gave it and the literal 360 of this line as divisor.",
+    "writer": 10030
+  },
+  {
+    "place": "Sources/Bottosson Oklab/Bottosson.Oklab.Lightness.Error.swift write unseen",
+    "digest": "4dabb58b5cf81568-a08e8ed2deb4fb42",
+    "claim": "safe",
+    "reason": "write(to:) of a Double writes the text of every value, infinite and NaN included, into any stream. The one line of write(_:to:) hands it a Double and a String, which description makes itself.",
+    "writer": 10030
+  }
+]

@@ -65,6 +65,21 @@ extension `Bottosson.Oklab Tests`.Test.Unit {
     }
 
     @Test
+    func `Lightness takes both ends of its range`() throws {
+        #expect(try Oklab.Lightness(0).value == 0)
+        #expect(try Oklab.Lightness(1).value == 1)
+    }
+
+    @Test
+    func `a Lightness error states the value and the valid range`() {
+        #expect {
+            _ = try Oklab.Lightness(1.5)
+        } throws: { error in
+            String(describing: error) == "Oklab lightness 1.5 is out of valid range 0.0...1.0"
+        }
+    }
+
+    @Test
     func `a Lightness gives the same color as its value`() throws {
         #expect(Oklab(l: try Oklab.Lightness(0.5), a: 0.1, b: -0.1) == Oklab(l: 0.5, a: 0.1, b: -0.1))
     }

@@ -10,12 +10,16 @@ extension Bottosson.Oklab.Lightness.Error {
     public var description: String {
         var text = "Oklab lightness "
         text.reserveCapacity(64)
-        value.write(to: &text)
+        Self.write(value, to: &text)
         text += " is out of valid range "
-        Self.validRange.lowerBound.write(to: &text)
+        Self.write(Self.validRange.lowerBound, to: &text)
         text += "..."
-        Self.validRange.upperBound.write(to: &text)
+        Self.write(Self.validRange.upperBound, to: &text)
         return text
+    }
+
+    private static func write(_ number: Double, to text: inout String) {
+        number.write(to: &text)
     }
 }
 
